@@ -1,0 +1,32 @@
+{
+    "template_image": "image.png",
+    "theme_name": "natal_01",
+    "photo_width": 281,
+    "photo_height": 270,
+    "photo_positions": [
+        [
+            140,
+            710
+        ],
+        [
+            484,
+            708
+        ],
+        [
+            831,
+            706
+        ],
+        [
+            136,
+            1097
+        ],
+        [
+            484,
+            1097
+        ],
+        [
+            832,
+            1097
+        ]
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "template_image": "image.png",
+    "theme_name": "santana2026",
+    "photo_width": 279,
+    "photo_height": 267,
+    "photo_positions": [
+        [
+            140,
+            708
+        ],
+        [
+            485,
+            708
+        ],
+        [
+            837,
+            710
+        ],
+        [
+            140,
+            1097
+        ],
+        [
+            485,
+            1101
+        ],
+        [
+            832,
+            1099
+        ]
+    ]
+}
